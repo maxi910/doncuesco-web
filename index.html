@@ -284,7 +284,6 @@ nav a.l:hover{text-decoration:underline}
 <li>Armamos las rutas: Costa e Interior, las dos los martes y los jueves.</li>
 <li>Te avisamos a qué hora llega Don Cuesco.</li>
 <li>Don Cuesco llega a esa hora con tu pedido.</li>
-<li>¿Se agotó algo? Te avisamos antes de salir a ruta y te lo llevamos en la próxima pasada, sin que tengas que pedirlo de nuevo.</li>
 </ol>
 <p style="margin-top:22px;font-weight:800;font-size:19px">Así tu negocio nunca se queda sin palta (ni sin nada).</p>
 </div>
@@ -338,7 +337,7 @@ nav a.l:hover{text-decoration:underline}
 <p class="hint">Lo llenas acá y se abre WhatsApp con el mensaje listo. Tú lo envías.</p>
 <div class="campo"><label for="f-nombre">Tu nombre</label><input type="text" id="f-nombre" name="nombre" autocomplete="name" required minlength="2" maxlength="60" aria-describedby="e-nombre"><p class="err" id="e-nombre"></p></div>
 <fieldset class="campo"><legend>¿Para dónde es?</legend><div class="ops"><label class="op"><input type="radio" name="tipo" value="local" checked> Mi local</label><label class="op"><input type="radio" name="tipo" value="casa"> Mi casa</label></div></fieldset>
-<div class="campo" id="c-local"><label for="f-local">Nombre del local <span class="opc">(opcional)</span></label><input type="text" id="f-local" name="local" autocomplete="organization" maxlength="80"></div>
+<div class="campo"><label for="f-direccion">Dirección</label><input type="text" id="f-direccion" name="direccion" autocomplete="street-address" required minlength="5" maxlength="120" placeholder="Calle, número y depto. o local" aria-describedby="e-direccion"><p class="err" id="e-direccion"></p></div>
 <div class="campo"><label for="f-comuna">Comuna</label><select id="f-comuna" name="comuna" required aria-describedby="e-comuna"><option value="">Elige tu comuna</option><optgroup label="Ruta Costa"><option>Viña del Mar</option><option>Reñaca</option><option>Concón</option><option>Valparaíso</option><option>Curauma</option><option>Casablanca</option></optgroup><optgroup label="Ruta Interior"><option>Villa Alemana</option><option>Peñablanca</option><option>Quilpué</option><option>Limache</option><option>Olmué</option><option>Quillota</option><option>La Cruz</option><option>Hijuelas</option></optgroup><option>Otra comuna</option></select><p class="err" id="e-comuna"></p></div>
 <div class="campo"><label for="f-pedido">¿Qué necesitas?</label><textarea id="f-pedido" name="pedido" rows="4" required minlength="5" maxlength="600" placeholder="Ej.: 2 cajas de palta de 11,2 kg P2 y 5 kg de nueces" aria-describedby="e-pedido"></textarea><p class="err" id="e-pedido"></p></div>
 <fieldset class="campo"><legend>Día de entrega</legend><div class="ops"><label class="op"><input type="radio" name="dia" value="Martes"> Martes</label><label class="op"><input type="radio" name="dia" value="Jueves"> Jueves</label><label class="op"><input type="radio" name="dia" value="Me da lo mismo" checked> Me da lo mismo</label></div></fieldset>
@@ -365,7 +364,7 @@ footer button.lnk{background:none;border:0;padding:0;font:inherit;text-decoratio
 <div class="wrap">
 <img src="assets/logo-negativo.svg" alt="Don Cuesco" width="300" height="88" loading="lazy" decoding="async">
 <div><strong>Despachos</strong><span>Martes y jueves</span><span>Rutas Costa e Interior</span></div>
-<div><strong>Base</strong><span>Villa Alemana, Región de Valparaíso</span><span><a class="mail" data-u="hola" data-d="doncuesco.cl" href="#contacto">hola [arroba] doncuesco.cl</a></span><span>© 2026 Don Cuesco</span></div>
+<div><strong>Dirección</strong><span>Villa Alemana, Región de Valparaíso</span><span><a class="mail" data-u="hola" data-d="doncuesco.cl" href="#contacto">hola [arroba] doncuesco.cl</a></span><span>© 2026 Don Cuesco</span></div>
 <nav class="legal" aria-label="Información legal"><a href="privacidad.html">Política de privacidad</a><a href="terminos.html">Términos y condiciones</a><button type="button" class="lnk" id="cookies-pref" hidden>Preferencias de cookies</button></nav>
 </div>
 </footer>
@@ -407,11 +406,10 @@ footer button.lnk{background:none;border:0;padding:0;font:inherit;text-decoratio
   const form = document.getElementById('pedido');
   if (form) {
     const abierto = Date.now();
-    const local = document.getElementById('c-local');
-    form.addEventListener('change', (e) => { if (e.target.name === 'tipo') local.hidden = e.target.value === 'casa'; });
     const limpiar = (t) => t.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '').replace(/\s+\n/g, '\n').trim();
     const reglas = {
       nombre: (v) => v.length < 2 ? 'Escribe tu nombre.' : v.length > 60 ? 'El nombre es muy largo.' : /[<>{}]|https?:/i.test(v) ? 'Revisa tu nombre.' : '',
+      direccion: (v) => v.length < 5 ? 'Escribe la dirección de entrega.' : v.length > 120 ? 'La dirección es muy larga.' : /[<>{}]|https?:/i.test(v) ? 'Revisa la dirección.' : '',
       comuna: (v) => v ? '' : 'Elige tu comuna.',
       pedido: (v) => v.length < 5 ? 'Cuéntanos qué necesitas.' : v.length > 600 ? 'El pedido es muy largo (máximo 600 letras).' : ''
     };
@@ -437,7 +435,8 @@ footer button.lnk{background:none;border:0;padding:0;font:inherit;text-decoratio
       const lineas = [
         'Hola Don Cuesco, quiero hacer un pedido.',
         'Nombre: ' + limpiar(d.nombre.value),
-        esCasa ? 'Es para: mi casa' : 'Local: ' + (limpiar(d.local.value) || 'sin nombre'),
+        'Es para: ' + (esCasa ? 'mi casa' : 'mi local'),
+        'Dirección: ' + limpiar(d.direccion.value),
         'Comuna: ' + d.comuna.value,
         'Día: ' + d.dia.value,
         'Pedido: ' + limpiar(d.pedido.value)
