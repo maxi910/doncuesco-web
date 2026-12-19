@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Don Cuesco — Palta y frutos secos a tu puerta</title>
 <meta name="claude:search" content="Sitio web de una página para Don Cuesco, un distribuidor de palta Hass y frutos secos para restoranes, cafés, hoteles, picás, locales y casas de la V Región. Muestra cómo hacer un pedido, los productos, los días de despacho por comuna, quiénes son y cómo contactarlos. Estilo de afiche alegre con verde, lima y mostaza, letras gruesas y un personaje de palta con chupalla.">
-<meta name="description" content="Palta y frutos secos a tu puerta para restoranes, cafés, hoteles, picás, locales y casas de la V Región, de Casablanca a Quillota. Pides hasta las 18:00 del día anterior y llegamos tu día, a la hora acordada.">
+<meta name="description" content="Palta y frutos secos a tu puerta para restoranes, cafés, hoteles, picás, locales y casas de la V Región, de Casablanca a Quillota. Pides la semana anterior y llegamos martes o jueves, a la hora que te avisamos.">
 <meta name="theme-color" content="#1f5c36">
 <link rel="canonical" href="https://doncuesco.cl/">
 <link rel="icon" href="assets/isotipo.svg" type="image/svg+xml">
@@ -89,10 +89,10 @@ nav a.l:hover{text-decoration:underline}
 <div class="txt">
 <span class="tag">Para tu local… ¡o a la puerta de tu casa!</span>
 <h1>Palta y <span>frutos secos</span> <span>a tu puerta.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13C40 3 70 19 110 10S180 4 222 11S282 15 296 6" stroke="#e4572e" stroke-width="7" fill="none" stroke-linecap="round"/></svg></span></h1>
-<p class="lead">Don Cuesco abastece restoranes, cafés, hoteles, picás y locales de la V Región, y también llega a la puerta de tu casa. Pides hasta las 18:00 del día anterior y llegamos tu día, siempre a la hora que acordamos.</p>
+<p class="lead">Don Cuesco abastece restoranes, cafés, hoteles, picás y locales de la V Región, y también llega a la puerta de tu casa. Pides la semana anterior, armamos la ruta y llegamos martes o jueves, a la hora que te avisamos.</p>
 <div class="ctas">
 <a class="btn wa" href="#contacto">Pedir por WhatsApp</a>
-<a class="btn alt" href="#dias">¿Qué día paso por tu comuna?</a>
+<a class="btn alt" href="#dias">¿Llego a tu comuna?</a>
 </div>
 <p class="fine">Pago contra entrega · Factura electrónica · Lista de precios cada lunes</p>
 </div>
@@ -117,8 +117,8 @@ nav a.l:hover{text-decoration:underline}
 <div class="wrap">
 <h2 style="max-width:760px">Pedir es más fácil que elegir una palta</h2>
 <ol class="steps">
-<li><b>1</b><div><h3>Pides por WhatsApp</h3><p>Hasta las 18:00 del día anterior, con un texto o una foto de tu lista. Frutos secos y más de 10 cajas de palta, con una semana de anticipación.</p></div></li>
-<li><b>2</b><div><h3>Te confirmamos</h3><p>El detalle, el total y la ventana horaria de entrega.</p></div></li>
+<li><b>1</b><div><h3>Pides por WhatsApp</h3><p>La semana anterior, con un texto o una foto de tu lista.</p></div></li>
+<li><b>2</b><div><h3>Te confirmamos</h3><p>El detalle, el total, el día y la hora de entrega.</p></div></li>
 <li><b>3</b><div><h3>Llega Don Cuesco</h3><p>Te avisamos al salir a ruta. Revisas al recibir y, si algo viene mal, se repone o se descuenta.</p></div></li>
 </ol>
 </div>
@@ -200,18 +200,21 @@ nav a.l:hover{text-decoration:underline}
 </section>
 
 <style>
-.rutas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 64px}
-.ruta{display:flex;align-items:center;gap:22px}
-.ruta img{width:clamp(120px,18vw,170px);flex:none}
+.dias-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px}
+.dias-top img{width:clamp(104px,13vw,140px)}
+.dias-top .sh{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin-left:8px}
+.rutas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.ruta{background:var(--papel);border:3px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--ink);padding:18px clamp(18px,3vw,26px)}
 .ruta small{display:block;font-weight:800;font-size:15px;color:var(--verde)}
 .ruta strong{display:block;font-size:clamp(21px,2.4vw,26px);line-height:1.3}
 </style>
 <section id="dias" class="band" style="background:var(--lima-s)">
 <div class="wrap">
 <h2>¿Qué día pasa Don Cuesco?</h2>
+<div class="dias-top"><img src="assets/sticker-martes.svg" alt="Pasa el martes"><img src="assets/sticker-jueves.svg" alt="Pasa el jueves"><p class="sh">Martes y jueves,<br>en las dos rutas</p></div>
 <div class="rutas">
-<div class="ruta"><img src="assets/sticker-martes.svg" alt="Pasa el martes"><div><small>Ruta Costa</small><strong>Viña&nbsp;del&nbsp;Mar, Reñaca, Concón, Valparaíso, Curauma y Casablanca</strong></div></div>
-<div class="ruta"><img src="assets/sticker-jueves.svg" alt="Pasa el jueves"><div><small>Ruta Interior</small><strong>Villa&nbsp;Alemana, Peñablanca, Quilpué, Limache, Olmué, Quillota, La&nbsp;Cruz e&nbsp;Hijuelas</strong></div></div>
+<div class="ruta"><div><small>Ruta Costa · martes y jueves</small><strong>Viña&nbsp;del&nbsp;Mar, Reñaca, Concón, Valparaíso, Curauma y Casablanca</strong></div></div>
+<div class="ruta"><div><small>Ruta Interior · martes y jueves</small><strong>Villa&nbsp;Alemana, Peñablanca, Quilpué, Limache, Olmué, Quillota, La&nbsp;Cruz e&nbsp;Hijuelas</strong></div></div>
 </div>
 <p style="font-size:19px">¿Estás en otra comuna? <a class="wa" href="#contacto" style="font-weight:700">Escríbenos</a> y te contamos cuándo pasamos por tu lado.</p>
 </div>
@@ -259,22 +262,23 @@ nav a.l:hover{text-decoration:underline}
 .prueba .sh{background:var(--mostaza);border:3px solid var(--ink);border-radius:18px;padding:16px 22px;font-size:28px;line-height:1.15;transform:rotate(2deg)}
 @media(max-width:860px){.promesa{grid-template-columns:1fr}}
 </style>
-<section class="wrap promesa">
+<section id="como-trabajamos" class="wrap promesa">
 <div class="ticket">
-<h2 style="font-size:clamp(34px,4.6vw,46px);margin-bottom:6px">Lo que prometemos</h2>
-<p style="color:var(--ink-s);margin-bottom:22px">Cinco cosas que cumplimos, pedido tras pedido:</p>
+<h2 style="font-size:clamp(34px,4.6vw,46px);margin-bottom:6px">Cómo trabajamos</h2>
+<p class="sh" style="font-size:clamp(22px,2.6vw,26px);color:var(--verde);margin-bottom:22px">Tu producto, nuestra planificación.</p>
 <ol>
-<li>Tu día de despacho no cambia, y te avisamos al salir a ruta.</li>
-<li>Pides hasta las 18:00 del día anterior por WhatsApp (frutos secos y más de 10 cajas de palta, con una semana).</li>
-<li>Eliges la madurez de la palta: para hoy, para 2 días o para 4 días.</li>
-<li>Palta y frutos secos llegan juntos, con una sola factura.</li>
-<li>Si algo llega mal, se repone en el siguiente despacho o se descuenta. Sin atados.</li>
+<li>La semana anterior juntamos todos los pedidos.</li>
+<li>Con eso armamos las rutas: Costa e Interior, las dos los martes y los jueves.</li>
+<li>Te avisamos a qué hora llega Don Cuesco.</li>
+<li>Don Cuesco llega a esa hora, con tu pedido completo.</li>
+<li>Si algo viene mal, se repone en el siguiente despacho o se descuenta. Sin atados.</li>
 </ol>
+<p style="margin-top:22px;font-weight:800;font-size:19px">Así tu negocio nunca se queda sin palta (ni sin nada).</p>
 </div>
 <div class="prueba">
-<p class="sh">¿Probamos una semana?</p>
-<p style="max-width:320px">Te llevamos una caja de prueba con palta en su punto y nueces, antes de tu primer pedido.</p>
-<a class="btn wa" href="#contacto" data-msg="Hola Don Cuesco, quiero pedir una caja de prueba">Pedir caja de prueba</a>
+<p class="sh">¿Trabajamos juntos?</p>
+<p style="max-width:320px">Cuéntanos qué usa tu cocina en una semana normal y armamos tu pedido con su día y su hora. Tú cocinas, nosotros planificamos.</p>
+<a class="btn wa" href="#contacto" data-msg="Hola Don Cuesco, quiero trabajar con ustedes">Conversemos por WhatsApp</a>
 <p class="fine" style="max-width:320px">Despacho sin costo desde $40.000 neto. Precios netos más IVA.</p>
 </div>
 </section>
