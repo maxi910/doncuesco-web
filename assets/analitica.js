@@ -9,7 +9,7 @@
  * cambiar con el botón "Preferencias de cookies" del pie de página.
  */
 (function () {
-  var GA_ID = '';
+  var GA_ID = 'G-9NDVRDGPSJ';
   var CLAVE = 'dc-cookies';
   var valido = /^G-[A-Z0-9]+$/.test(GA_ID);
   var cargado = false;
