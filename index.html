@@ -3,22 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Don Cuesco — Palta y frutos secos a tu puerta</title>
+<title>Don Cuesco | Palta y frutos secos a tu puerta en la V Región</title>
 <meta name="claude:search" content="Sitio web de una página para Don Cuesco, un distribuidor de palta Hass y frutos secos para restoranes, cafés, hoteles, picás, locales y casas de la V Región. Muestra cómo hacer un pedido, los productos, los días de despacho por comuna, quiénes son y cómo contactarlos. Estilo de afiche alegre con verde, lima y mostaza, letras gruesas y un personaje de palta con chupalla.">
-<meta name="description" content="Palta y frutos secos a tu puerta para restoranes, cafés, hoteles, picás, locales y casas de la V Región, de Casablanca a Quillota. Pides la semana anterior y llegamos martes o jueves, a la hora que te avisamos.">
+<meta name="description" content="Palta Hass y frutos secos para restoranes, cafés, hoteles, picás y casas de la V Región. Pides por WhatsApp y llegamos martes o jueves, a la hora que te avisamos.">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#1f5c36">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
 <link rel="canonical" href="https://doncuesco.cl/">
+<link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="assets/isotipo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="Don Cuesco">
 <meta property="og:url" content="https://doncuesco.cl/">
-<meta property="og:title" content="Don Cuesco — Palta y frutos secos a tu puerta">
-<meta property="og:description" content="Palta y frutos secos para restoranes, cafés, hoteles, picás, locales y casas de la V Región.">
+<meta property="og:title" content="Don Cuesco | Palta y frutos secos a tu puerta">
+<meta property="og:description" content="Palta Hass y frutos secos para restoranes, cafés, hoteles, picás y casas de la V Región. Llegamos martes y jueves.">
 <meta property="og:image" content="https://doncuesco.cl/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Don Cuesco, una palta con chupalla y bigote: palta y frutos secos a tu puerta">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Don Cuesco | Palta y frutos secos a tu puerta">
+<meta name="twitter:description" content="Palta Hass y frutos secos para restoranes, cafés, hoteles, picás y casas de la V Región.">
+<meta name="twitter:image" content="https://doncuesco.cl/assets/og.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Don Cuesco","description":"Distribución de palta Hass y frutos secos para restoranes, cafés, hoteles, picás, locales y casas.","url":"https://doncuesco.cl/","email":"hola@doncuesco.cl","telephone":"+56939303373","image":"https://doncuesco.cl/assets/og.png","address":{"@type":"PostalAddress","addressLocality":"Villa Alemana","addressRegion":"Región de Valparaíso","addressCountry":"CL"},"areaServed":["Villa Alemana","Quilpué","Limache","Olmué","Viña del Mar","Concón","Valparaíso","Casablanca","Quillota","La Cruz","Hijuelas"]}
+{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://doncuesco.cl/#negocio","name":"Don Cuesco","description":"Distribución de palta Hass y frutos secos para restoranes, cafés, hoteles, picás, locales y casas de la V Región. Despachos martes y jueves.","url":"https://doncuesco.cl/","telephone":"+56939303373","image":"https://doncuesco.cl/assets/og.png","logo":"https://doncuesco.cl/assets/icon-512.png","sameAs":["https://www.instagram.com/doncuesco.cl/"],"address":{"@type":"PostalAddress","addressLocality":"Villa Alemana","addressRegion":"Región de Valparaíso","addressCountry":"CL"},"areaServed":["Viña del Mar","Reñaca","Concón","Valparaíso","Curauma","Casablanca","Villa Alemana","Peñablanca","Quilpué","Limache","Olmué","Quillota","La Cruz","Hijuelas"]}
 </script>
 <style>
 @font-face{font-family:Shrikhand;src:url(assets/fonts/shrikhand.woff2) format("woff2");font-display:swap}
@@ -35,12 +49,16 @@ a{color:var(--verde)}
 .btn{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;font-weight:700;border:3px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);padding:10px 20px;background:var(--verde);color:var(--papel);transition:transform .1s,box-shadow .1s}
 .btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink);color:var(--papel)}
 .btn.alt{background:var(--mostaza);color:var(--ink)}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--tomate);outline-offset:3px}
+a:focus-visible,.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--tomate);outline-offset:3px}
+button.btn{font:inherit;font-weight:700;cursor:pointer}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--ink);color:var(--papel);padding:10px 16px;border-radius:10px}
+.skip:focus{left:16px}
 .tag{display:inline-block;background:var(--mostaza);border:3px solid var(--ink);border-radius:8px;padding:4px 14px;font-weight:800;font-size:15px;transform:rotate(-2deg)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<a class="skip" href="#inicio">Saltar al contenido</a>
 
 <style>
 .toldo{display:block;width:100%;height:56px}
@@ -89,7 +107,7 @@ nav a.l:hover{text-decoration:underline}
 <div class="txt">
 <span class="tag">Para tu local… ¡o a la puerta de tu casa!</span>
 <h1>Palta y <span>frutos secos</span> <span>a tu puerta.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13C40 3 70 19 110 10S180 4 222 11S282 15 296 6" stroke="#e4572e" stroke-width="7" fill="none" stroke-linecap="round"/></svg></span></h1>
-<p class="lead">Don Cuesco abastece restoranes, cafés, hoteles, picás y locales de la V Región, y también llega a la puerta de tu casa. Pides la semana anterior, armamos la ruta y llegamos martes o jueves, a la hora que te avisamos.</p>
+<p class="lead">Don Cuesco abastece restoranes, cafés, hoteles, picás y locales de la V Región, y también llega a la puerta de tu casa. Pides por WhatsApp, juntamos los pedidos y llegamos el martes o el jueves, a la hora que te avisamos.</p>
 <div class="ctas">
 <a class="btn wa" href="#contacto">Pedir por WhatsApp</a>
 <a class="btn alt" href="#dias">¿Llego a tu comuna?</a>
@@ -98,9 +116,9 @@ nav a.l:hover{text-decoration:underline}
 </div>
 <div class="char">
 <div class="disc"></div>
-<img class="me" src="assets/isotipo.svg" alt="Don Cuesco: una palta con chupalla y bigote">
+<img class="me" src="assets/isotipo.svg" width="200" height="200" fetchpriority="high" alt="Don Cuesco: una palta con chupalla y bigote">
 <div class="bubble">Pasé a las 10:15, como le dije.</div>
-<img class="stk" src="assets/sticker-martes.svg" alt="Pasa el martes">
+<img class="stk" src="assets/sticker-martes.svg" width="280" height="280" alt="Pasa el martes">
 </div>
 </section>
 
@@ -117,7 +135,7 @@ nav a.l:hover{text-decoration:underline}
 <div class="wrap">
 <h2 style="max-width:760px">Pedir es más fácil que elegir una palta</h2>
 <ol class="steps">
-<li><b>1</b><div><h3>Pides por WhatsApp</h3><p>La semana anterior, con un texto o una foto de tu lista.</p></div></li>
+<li><b>1</b><div><h3>Pides por WhatsApp</h3><p>Con un texto o una foto de tu lista. Frutos secos y más de 10 cajas de palta, con una semana de anticipación.</p></div></li>
 <li><b>2</b><div><h3>Te confirmamos</h3><p>El detalle, el total, el día y la hora de entrega.</p></div></li>
 <li><b>3</b><div><h3>Llega Don Cuesco</h3><p>Te avisamos al salir a ruta. Revisas al recibir y, si algo viene mal, se repone o se descuenta.</p></div></li>
 </ol>
@@ -140,7 +158,7 @@ nav a.l:hover{text-decoration:underline}
 <h2>Lo que trae Don Cuesco</h2>
 <div class="prods">
 <article class="card" style="background:var(--lima)">
-<picture><source type="image/webp" srcset="assets/fotos/palta-caja.webp"><img class="pic" src="assets/fotos/palta-caja.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Caja de paltas Hass enteras, algunas más verdes y otras más maduras" style="transform:rotate(-1.5deg)"></picture>
+<picture><source type="image/webp" srcset="assets/fotos/palta-caja-600.webp 600w, assets/fotos/palta-caja.webp 960w" sizes="(max-width: 980px) calc(100vw - 80px), 510px"><img class="pic" src="assets/fotos/palta-caja.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Caja de paltas Hass enteras, algunas más verdes y otras más maduras" style="transform:rotate(-1.5deg)"></picture>
 <h3>Palta Hass, en el punto que pidas</h3>
 <p>La separamos por madurez para que no se te pase ni te llegue dura el día de más pega.</p>
 <div class="chips"><span>P1 · para hoy</span><span>P2 · en 2 días</span><span>P3 · en 4 días</span></div>
@@ -152,7 +170,7 @@ nav a.l:hover{text-decoration:underline}
 <p class="nota">¿Más de 10 cajas? Pídelas con una semana de anticipación.</p>
 </article>
 <article class="card" style="background:var(--cuesco);color:var(--papel)">
-<picture><source type="image/webp" srcset="assets/fotos/almendras.webp"><img class="pic" src="assets/fotos/almendras.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Almendras enteras en su bolsa, dentro de la caja" style="transform:rotate(1.5deg)"></picture>
+<picture><source type="image/webp" srcset="assets/fotos/almendras-600.webp 600w, assets/fotos/almendras.webp 960w" sizes="(max-width: 980px) calc(100vw - 80px), 510px"><img class="pic" src="assets/fotos/almendras.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Almendras enteras en su bolsa, dentro de la caja" style="transform:rotate(1.5deg)"></picture>
 <h3>Frutos secos de lote fresco</h3>
 <p>Probamos cada lote antes de despacharlo. Van en su envase original, con su etiqueta.</p>
 <div class="chips" style="color:var(--ink)"><span>Nueces</span><span>Almendras</span><span>Maní</span><span>Castañas y más</span></div>
@@ -188,9 +206,9 @@ nav a.l:hover{text-decoration:underline}
 <h2 id="fotos-t">Tu Palta</h2>
 <p class="sub">Fotos nuestras, no de catálogo: palta Hass entera, con su cáscara, como la recibes en tu cocina.</p>
 <ul class="galeria">
-<li><figure class="foto"><picture><source type="image/webp" srcset="assets/fotos/palta-en-mano.webp"><img src="assets/fotos/palta-en-mano.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Una mano sostiene tres paltas Hass sobre una caja abierta"></picture><figcaption>Elegidas a mano</figcaption></figure></li>
-<li><figure class="foto"><picture><source type="image/webp" srcset="assets/fotos/palta-caja-ordenada.webp"><img src="assets/fotos/palta-caja-ordenada.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Caja de cartón con paltas Hass ordenadas en filas"></picture><figcaption>Ordenadas en su caja</figcaption></figure></li>
-<li><figure class="foto"><picture><source type="image/webp" srcset="assets/fotos/palta-caja-llena.webp"><img src="assets/fotos/palta-caja-llena.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Caja llena de paltas Hass vista desde arriba"></picture><figcaption>Recién retiradas</figcaption></figure></li>
+<li><figure class="foto"><picture><source type="image/webp" srcset="assets/fotos/palta-en-mano-480.webp 480w, assets/fotos/palta-en-mano.webp 720w" sizes="(max-width: 860px) min(270px, 70vw), 340px"><img src="assets/fotos/palta-en-mano.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Una mano sostiene tres paltas Hass sobre una caja abierta"></picture><figcaption>Elegidas a mano</figcaption></figure></li>
+<li><figure class="foto"><picture><source type="image/webp" srcset="assets/fotos/palta-caja-ordenada-480.webp 480w, assets/fotos/palta-caja-ordenada.webp 720w" sizes="(max-width: 860px) min(270px, 70vw), 340px"><img src="assets/fotos/palta-caja-ordenada.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Caja de cartón con paltas Hass ordenadas en filas"></picture><figcaption>Ordenadas en su caja</figcaption></figure></li>
+<li><figure class="foto"><picture><source type="image/webp" srcset="assets/fotos/palta-caja-llena-480.webp 480w, assets/fotos/palta-caja-llena.webp 720w" sizes="(max-width: 860px) min(270px, 70vw), 340px"><img src="assets/fotos/palta-caja-llena.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Caja llena de paltas Hass vista desde arriba"></picture><figcaption>Recién retiradas</figcaption></figure></li>
 </ul>
 </section>
 
@@ -206,7 +224,7 @@ nav a.l:hover{text-decoration:underline}
 <section id="dias" class="band" style="background:var(--lima-s)">
 <div class="wrap">
 <h2>¿Qué día pasa Don Cuesco?</h2>
-<div class="dias-top"><img src="assets/sticker-martes.svg" alt="Pasa el martes"><img src="assets/sticker-jueves.svg" alt="Pasa el jueves"><p class="sh">Martes y jueves,<br>en las dos rutas</p></div>
+<div class="dias-top"><img src="assets/sticker-martes.svg" width="280" height="280" loading="lazy" decoding="async" alt="Pasa el martes"><img src="assets/sticker-jueves.svg" width="280" height="280" loading="lazy" decoding="async" alt="Pasa el jueves"><p class="sh">Martes y jueves,<br>en las dos rutas</p></div>
 <div class="rutas">
 <div class="ruta"><div><small>Ruta Costa · martes y jueves</small><strong>Viña&nbsp;del&nbsp;Mar, Reñaca, Concón, Valparaíso, Curauma y Casablanca</strong></div></div>
 <div class="ruta"><div><small>Ruta Interior · martes y jueves</small><strong>Villa&nbsp;Alemana, Peñablanca, Quilpué, Limache, Olmué, Quillota, La&nbsp;Cruz e&nbsp;Hijuelas</strong></div></div>
@@ -236,7 +254,7 @@ nav a.l:hover{text-decoration:underline}
 </style>
 <section id="nosotros" class="wrap nos">
 <figure class="polaroid" style="margin:0">
-<picture><source type="image/webp" srcset="assets/fotos/eugenio-prida.webp"><img class="ph-foto" src="assets/fotos/eugenio-prida.jpg" width="760" height="950" loading="lazy" decoding="async" alt="Eugenio Prida sonríe y saluda con la mano en una calle soleada"></picture>
+<picture><source type="image/webp" srcset="assets/fotos/eugenio-prida-480.webp 480w, assets/fotos/eugenio-prida.webp 760w" sizes="(max-width: 760px) min(282px, 76vw), 350px"><img class="ph-foto" src="assets/fotos/eugenio-prida.jpg" width="760" height="950" loading="lazy" decoding="async" alt="Eugenio Prida sonríe y saluda con la mano en una calle soleada"></picture>
 <p>Eugenio Prida</p>
 </figure>
 <div class="txt">
@@ -262,10 +280,11 @@ nav a.l:hover{text-decoration:underline}
 <h2 style="font-size:clamp(34px,4.6vw,46px);margin-bottom:6px">Cómo trabajamos</h2>
 <p class="sh" style="font-size:clamp(22px,2.6vw,26px);color:var(--verde);margin-bottom:22px">Tu producto, nuestra planificación.</p>
 <ol>
-<li>La semana anterior juntamos todos los pedidos.</li>
-<li>Con eso armamos las rutas: Costa e Interior, las dos los martes y los jueves.</li>
+<li>Juntamos los pedidos de cada pasada.</li>
+<li>Armamos las rutas: Costa e Interior, las dos los martes y los jueves.</li>
 <li>Te avisamos a qué hora llega Don Cuesco.</li>
-<li>Don Cuesco llega a esa hora, con tu pedido completo.</li>
+<li>Don Cuesco llega a esa hora con tu pedido.</li>
+<li>Si algo no está en stock, va en la siguiente pasada.</li>
 </ol>
 <p style="margin-top:22px;font-weight:800;font-size:19px">Así tu negocio nunca se queda sin palta (ni sin nada).</p>
 </div>
@@ -278,24 +297,56 @@ nav a.l:hover{text-decoration:underline}
 
 <style>
 .contacto{background:var(--mostaza);border-top:3px solid var(--ink);padding-block:clamp(56px,8vw,80px)}
-.contacto .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.contacto .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,56px);align-items:start}
+.contacto .izq{display:flex;flex-direction:column;gap:20px}
+.form{background:var(--papel);border:3px solid var(--ink);border-radius:22px;box-shadow:8px 8px 0 var(--ink);padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;gap:16px}
+.form h3{font-size:clamp(26px,3vw,32px)}
+.form .hint{color:var(--ink-s)}
+.campo{display:flex;flex-direction:column;gap:6px;border:0;margin:0;padding:0}
+.campo label,.campo legend{font-weight:800}
+.campo legend{padding:0;margin-bottom:6px}
+.campo .opc{font-weight:500;color:var(--ink-s)}
+.campo input[type=text],.campo select,.campo textarea{font:inherit;font-size:17px;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:12px;padding:10px 12px;min-height:48px;width:100%}
+.campo textarea{resize:vertical}
+.campo [aria-invalid=true]{border-color:#b3261e;background:#fff5f4}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{display:inline-flex;align-items:center;gap:8px;background:#fff;border:3px solid var(--ink);border-radius:999px;padding:8px 14px;min-height:44px;font-weight:700;cursor:pointer}
+.op input{width:18px;height:18px;accent-color:var(--verde);margin:0}
+.err{color:#b3261e;font-weight:700;font-size:15px}
+.err:empty{display:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form .btn{align-self:flex-start}
 .medios{display:flex;flex-direction:column;gap:14px;list-style:none;margin:0;padding:0}
 .medios li{background:var(--papel);border:3px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);padding:14px 18px}
 .medios small{display:block;font-weight:700;color:var(--ink-s)}
 .medios a{font-weight:800;font-size:20px;color:var(--ink);overflow-wrap:anywhere}
-@media(max-width:760px){.contacto .wrap{grid-template-columns:1fr}}
+@media(max-width:860px){.contacto .wrap{grid-template-columns:1fr}}
 </style>
 <section id="contacto" class="contacto">
 <div class="wrap">
-<div style="display:flex;flex-direction:column;gap:16px">
+<div class="izq">
 <h2>Conversemos</h2>
 <p style="font-size:19px;max-width:460px">Cuéntanos qué cocina tienes, cuánta palta usas a la semana y en qué comuna estás. Te respondemos con precios y tu día de despacho.</p>
-</div>
 <ul class="medios">
 <li id="wa-row" hidden><small>WhatsApp, para pedidos</small><a class="wa" id="wa-num" href="#contacto"></a></li>
-<li><small>Correo</small><a href="mailto:hola@doncuesco.cl">hola@doncuesco.cl</a></li>
-<li><small>Instagram</small><a href="https://www.instagram.com/doncuesco.cl/">@doncuesco.cl</a></li>
+<li><small>Correo</small><a class="mail" data-u="hola" data-d="doncuesco.cl" href="#contacto">hola [arroba] doncuesco.cl</a></li>
+<li><small>Instagram</small><a class="ig" href="https://www.instagram.com/doncuesco.cl/" rel="noopener">@doncuesco.cl</a></li>
 </ul>
+</div>
+<form id="pedido" class="form" novalidate aria-labelledby="pedido-t">
+<h3 id="pedido-t">Arma tu pedido</h3>
+<p class="hint">Lo llenas acá y se abre WhatsApp con el mensaje listo. Tú lo envías.</p>
+<div class="campo"><label for="f-nombre">Tu nombre</label><input type="text" id="f-nombre" name="nombre" autocomplete="name" required minlength="2" maxlength="60" aria-describedby="e-nombre"><p class="err" id="e-nombre"></p></div>
+<fieldset class="campo"><legend>¿Para dónde es?</legend><div class="ops"><label class="op"><input type="radio" name="tipo" value="local" checked> Mi local</label><label class="op"><input type="radio" name="tipo" value="casa"> Mi casa</label></div></fieldset>
+<div class="campo" id="c-local"><label for="f-local">Nombre del local <span class="opc">(opcional)</span></label><input type="text" id="f-local" name="local" autocomplete="organization" maxlength="80"></div>
+<div class="campo"><label for="f-comuna">Comuna</label><select id="f-comuna" name="comuna" required aria-describedby="e-comuna"><option value="">Elige tu comuna</option><optgroup label="Ruta Costa"><option>Viña del Mar</option><option>Reñaca</option><option>Concón</option><option>Valparaíso</option><option>Curauma</option><option>Casablanca</option></optgroup><optgroup label="Ruta Interior"><option>Villa Alemana</option><option>Peñablanca</option><option>Quilpué</option><option>Limache</option><option>Olmué</option><option>Quillota</option><option>La Cruz</option><option>Hijuelas</option></optgroup><option>Otra comuna</option></select><p class="err" id="e-comuna"></p></div>
+<div class="campo"><label for="f-pedido">¿Qué necesitas?</label><textarea id="f-pedido" name="pedido" rows="4" required minlength="5" maxlength="600" placeholder="Ej.: 2 cajas de palta de 11,2 kg P2 y 5 kg de nueces" aria-describedby="e-pedido"></textarea><p class="err" id="e-pedido"></p></div>
+<fieldset class="campo"><legend>Día de entrega</legend><div class="ops"><label class="op"><input type="radio" name="dia" value="Martes"> Martes</label><label class="op"><input type="radio" name="dia" value="Jueves"> Jueves</label><label class="op"><input type="radio" name="dia" value="Me da lo mismo" checked> Me da lo mismo</label></div></fieldset>
+<div class="hp" aria-hidden="true"><label for="f-web">No llenar este campo</label><input type="text" id="f-web" name="web" tabindex="-1" autocomplete="off"></div>
+<p class="err" id="e-form" role="alert"></p>
+<button class="btn" type="submit">Enviar por WhatsApp</button>
+<p class="fine">Tus datos solo se usan para responder tu pedido. Lee la <a href="privacidad.html">política de privacidad</a>.</p>
+</form>
 </div>
 </section>
 
@@ -306,15 +357,20 @@ footer{background:var(--ink);color:var(--papel);padding-block:48px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center}
 footer img{height:88px;width:auto}
 footer div div{display:flex;flex-direction:column;gap:4px;font-size:15px}
-footer a{color:var(--lima)}
+footer a,footer button.lnk{color:var(--lima)}
+footer .legal{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 24px;border-top:1px solid #3b362e;padding-top:20px;font-size:15px}
+footer button.lnk{background:none;border:0;padding:0;font:inherit;text-decoration:underline;cursor:pointer}
 </style>
 <footer>
 <div class="wrap">
-<img src="assets/logo-negativo.svg" alt="Don Cuesco" width="300" height="88">
-<div><strong>Despachos</strong><span>Martes: ruta Costa</span><span>Jueves: ruta Interior</span></div>
-<div><strong>Base</strong><span>Villa Alemana, Región de Valparaíso</span><span><a href="mailto:hola@doncuesco.cl">hola@doncuesco.cl</a></span><span>© 2026 Don Cuesco</span></div>
+<img src="assets/logo-negativo.svg" alt="Don Cuesco" width="300" height="88" loading="lazy" decoding="async">
+<div><strong>Despachos</strong><span>Martes y jueves</span><span>Rutas Costa e Interior</span></div>
+<div><strong>Base</strong><span>Villa Alemana, Región de Valparaíso</span><span><a class="mail" data-u="hola" data-d="doncuesco.cl" href="#contacto">hola [arroba] doncuesco.cl</a></span><span>© 2026 Don Cuesco</span></div>
+<nav class="legal" aria-label="Información legal"><a href="privacidad.html">Política de privacidad</a><a href="terminos.html">Términos y condiciones</a><button type="button" class="lnk" id="cookies-pref" hidden>Preferencias de cookies</button></nav>
 </div>
 </footer>
+
+<script src="assets/analitica.js" defer></script>
 
 <script>
 {
@@ -322,13 +378,75 @@ footer a{color:var(--lima)}
   // Mientras esté vacío, los botones de WhatsApp llevan a la sección de contacto.
   const WA = '56939303373';
   const saludo = 'Hola Don Cuesco, quiero hacer un pedido';
-  if (/^56\d{9}$/.test(WA)) {
+  const waOk = /^56\d{9}$/.test(WA);
+  const waUrl = (texto) => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(texto);
+
+  const evento = (nombre, datos) => window.dcEvento && window.dcEvento(nombre, datos);
+
+  // ---- WhatsApp ----
+  if (waOk) {
     for (const a of document.querySelectorAll('a.wa')) {
-      a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(a.dataset.msg || saludo);
+      a.href = waUrl(a.dataset.msg || saludo);
+      a.addEventListener('click', () => evento('generate_lead', { method: 'whatsapp', seccion: a.closest('section,header,footer')?.id || 'encabezado' }));
     }
     const num = document.getElementById('wa-num');
     num.textContent = '+' + WA.slice(0, 2) + ' ' + WA.slice(2, 3) + ' ' + WA.slice(3, 7) + ' ' + WA.slice(7);
     document.getElementById('wa-row').hidden = false;
+  }
+
+  // ---- Correo protegido contra robots: se arma recién en el navegador ----
+  for (const a of document.querySelectorAll('a.mail')) {
+    const correo = a.dataset.u + '@' + a.dataset.d;
+    a.href = 'mailto:' + correo;
+    a.textContent = correo;
+    a.addEventListener('click', () => evento('contact', { method: 'email' }));
+  }
+  document.querySelector('a.ig')?.addEventListener('click', () => evento('select_content', { content_type: 'instagram' }));
+
+  // ---- Formulario de pedido ----
+  const form = document.getElementById('pedido');
+  if (form) {
+    const abierto = Date.now();
+    const local = document.getElementById('c-local');
+    form.addEventListener('change', (e) => { if (e.target.name === 'tipo') local.hidden = e.target.value === 'casa'; });
+    const limpiar = (t) => t.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '').replace(/\s+\n/g, '\n').trim();
+    const reglas = {
+      nombre: (v) => v.length < 2 ? 'Escribe tu nombre.' : v.length > 60 ? 'El nombre es muy largo.' : /[<>{}]|https?:/i.test(v) ? 'Revisa tu nombre.' : '',
+      comuna: (v) => v ? '' : 'Elige tu comuna.',
+      pedido: (v) => v.length < 5 ? 'Cuéntanos qué necesitas.' : v.length > 600 ? 'El pedido es muy largo (máximo 600 letras).' : ''
+    };
+    function revisar(nombre) {
+      const campo = form.elements[nombre];
+      const msg = reglas[nombre](limpiar(campo.value));
+      campo.setAttribute('aria-invalid', msg ? 'true' : 'false');
+      document.getElementById('e-' + nombre).textContent = msg;
+      return !msg;
+    }
+    for (const n of Object.keys(reglas)) form.elements[n].addEventListener('blur', () => { if (form.elements[n].value) revisar(n); });
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const errForm = document.getElementById('e-form');
+      errForm.textContent = '';
+      // Antispam: campo trampa lleno o envío en menos de 3 segundos = robot. No se hace nada.
+      if (form.elements.web.value || Date.now() - abierto < 3000) return;
+      const malos = Object.keys(reglas).filter((n) => !revisar(n));
+      if (malos.length) { form.elements[malos[0]].focus(); errForm.textContent = 'Revisa los campos marcados.'; return; }
+      if (!waOk) { errForm.textContent = 'El WhatsApp no está disponible. Escríbenos al correo.'; return; }
+      const d = form.elements;
+      const esCasa = d.tipo.value === 'casa';
+      const lineas = [
+        'Hola Don Cuesco, quiero hacer un pedido.',
+        'Nombre: ' + limpiar(d.nombre.value),
+        esCasa ? 'Es para: mi casa' : 'Local: ' + (limpiar(d.local.value) || 'sin nombre'),
+        'Comuna: ' + d.comuna.value,
+        'Día: ' + d.dia.value,
+        'Pedido: ' + limpiar(d.pedido.value)
+      ];
+      evento('generate_lead', { method: 'formulario', comuna: d.comuna.value, tipo: esCasa ? 'casa' : 'local' });
+      const url = waUrl(lineas.join('\n'));
+      const w = window.open(url, '_blank');
+      if (w) w.opener = null; else location.href = url;
+    });
   }
 }
 </script>
