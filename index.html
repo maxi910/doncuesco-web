@@ -239,20 +239,22 @@ nav a.l:hover{text-decoration:underline}
 .polaroid .ph{aspect-ratio:4/5;background:var(--lima-s);display:grid;place-items:center}
 .polaroid .ph img{width:70%}
 .polaroid p{margin-top:14px;text-align:center;font:24px/1.1 Shrikhand,serif}
+.polaroid .ph-foto{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--lima-s)}
 .nos .txt{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
 .nos .txt p{font-size:19px;line-height:1.6}
 @media(max-width:760px){.nos{grid-template-columns:1fr}.polaroid{width:min(320px,84%)}}
 </style>
 <section id="nosotros" class="wrap nos">
 <figure class="polaroid" style="margin:0">
-<div class="ph"><img src="assets/isotipo.svg" alt="Don Cuesco, el personaje de la marca"></div>
-<p>Eugenio y Maximiliano</p>
+<picture><source type="image/webp" srcset="assets/fotos/eugenio-prida.webp"><img class="ph-foto" src="assets/fotos/eugenio-prida.jpg" width="760" height="950" loading="lazy" decoding="async" alt="Eugenio Prida sonríe y saluda con la mano en una calle soleada"></picture>
+<p>Eugenio Prida</p>
 </figure>
 <div class="txt">
 <span class="tag">Quiénes somos</span>
 <h2>Detrás del bigote hay una familia</h2>
 <p>Don Cuesco es un emprendimiento familiar de Villa Alemana. Lo armamos Eugenio y Maximiliano Prida con una idea simple: que las cocinas de la zona tengan palta en su punto y frutos secos frescos, siempre el mismo día.</p>
 <p>Trabajamos directo con productores y proveedores de confianza, y nos importa más cumplir que prometer. Cuando escribes a nuestro WhatsApp, te contestamos nosotros.</p>
+<p>Eugenio, el de la foto, es el que hace posible todo esto: está a cargo del día a día de Don Cuesco.</p>
 <p class="sh" style="font-size:26px;color:var(--verde)">Familia Prida</p>
 </div>
 </section>
