@@ -127,7 +127,7 @@ nav a.l:hover{text-decoration:underline}
 <style>
 .prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:36px}
 .card{border:3px solid var(--ink);border-radius:28px;box-shadow:8px 8px 0 var(--ink);padding:clamp(20px,3vw,28px);display:flex;flex-direction:column;gap:18px}
-.card .pic{width:100%;aspect-ratio:16/10;border:3px solid var(--ink);border-radius:10px;display:block}
+.card .pic{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border:3px solid var(--ink);border-radius:10px;display:block;background:var(--lima-s)}
 .card h3{font-size:clamp(28px,3.2vw,34px);line-height:1.1}
 .chips{display:flex;flex-wrap:wrap;gap:10px;font-weight:700}
 .chips span{background:var(--papel);border:3px solid var(--ink);border-radius:999px;padding:6px 14px}
@@ -141,13 +141,7 @@ nav a.l:hover{text-decoration:underline}
 <h2>Lo que trae Don Cuesco</h2>
 <div class="prods">
 <article class="card" style="background:var(--lima)">
-<svg class="pic" viewBox="0 0 400 250" role="img" aria-label="Dibujo de dos mitades de palta y una palta entera" style="background:var(--lima-s);transform:rotate(-1.5deg)">
-<g stroke="#1e1b16" stroke-width="5" stroke-linejoin="round">
-<g transform="translate(70 30) rotate(-12 60 95)"><path d="M60 8C30 8 24 52 18 84C8 140 22 190 64 190C106 190 118 140 108 84C102 52 90 8 60 8Z" fill="#1f5c36"/><path d="M60 24C38 24 34 60 30 88C22 136 34 174 64 174C94 174 104 136 96 88C92 60 82 24 60 24Z" fill="#cde86f" stroke="none"/><circle cx="62" cy="118" r="30" fill="#6e3f1f"/><path d="M50 104q8-8 18-4" fill="none" stroke="#fff9ee" stroke-width="4" stroke-linecap="round"/></g>
-<g transform="translate(180 40) rotate(10 60 95)"><path d="M60 8C30 8 24 52 18 84C8 140 22 190 64 190C106 190 118 140 108 84C102 52 90 8 60 8Z" fill="#1f5c36"/><path d="M60 24C38 24 34 60 30 88C22 136 34 174 64 174C94 174 104 136 96 88C92 60 82 24 60 24Z" fill="#cde86f" stroke="none"/><ellipse cx="62" cy="118" rx="27" ry="30" fill="#eef4cc" stroke="#1e1b16" stroke-width="4"/></g>
-<g transform="translate(292 70) rotate(18 45 75)"><path d="M45 6C22 6 18 40 13 66C5 110 16 148 48 148C80 148 89 110 81 66C76 40 68 6 45 6Z" fill="#2d4a24"/><g fill="#1e1b16" stroke="none"><circle cx="30" cy="60" r="3"/><circle cx="52" cy="44" r="3"/><circle cx="60" cy="84" r="3"/><circle cx="34" cy="104" r="3"/><circle cx="58" cy="122" r="3"/><circle cx="44" cy="80" r="3"/></g></g>
-</g>
-</svg>
+<picture><source type="image/webp" srcset="assets/fotos/palta-caja.webp"><img class="pic" src="assets/fotos/palta-caja.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Caja de paltas Hass enteras, algunas más verdes y otras más maduras" style="transform:rotate(-1.5deg)"></picture>
 <h3>Palta Hass, en el punto que pidas</h3>
 <p>La separamos por madurez para que no se te pase ni te llegue dura el día de más pega.</p>
 <div class="chips"><span>P1 · para hoy</span><span>P2 · en 2 días</span><span>P3 · en 4 días</span></div>
@@ -159,14 +153,7 @@ nav a.l:hover{text-decoration:underline}
 <p class="nota">¿Más de 10 cajas? Pídelas con una semana de anticipación.</p>
 </article>
 <article class="card" style="background:var(--cuesco);color:var(--papel)">
-<svg class="pic" viewBox="0 0 400 250" role="img" aria-label="Dibujo de nueces, almendras y maní" style="background:#8a5a36;transform:rotate(1.5deg)">
-<g stroke="#1e1b16" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-<g fill="#d8a565"><circle cx="90" cy="90" r="38"/><circle cx="250" cy="70" r="34"/><circle cx="170" cy="170" r="36"/></g>
-<g fill="none"><path d="M90 54v72M72 66q18 12 0 24t0 24M108 66q-18 12 0 24t0 24"/><path d="M250 38v64M234 48q16 10 0 22t0 22M266 48q-16 10 0 22t0 22"/><path d="M170 136v68M153 148q17 11 0 22t0 22M187 148q-17 11 0 22t0 22"/></g>
-<g fill="#b5763d"><path d="M320 120c-22 8-30 40-16 56c14 14 40 0 42-26c2-20-10-34-26-30Z"/><path d="M70 170c-20 4-30 32-18 48c12 14 36 4 40-18c4-18-8-32-22-30Z"/><path d="M330 30c-18 4-24 28-12 40c12 12 32 2 34-18c2-14-8-24-22-22Z"/></g>
-<g fill="#e8c48e"><path d="M250 190c-6-14 6-26 18-20c10 4 16-2 24-2c14 0 20 18 8 28c-8 6-18 2-26 6c-12 6-20-2-24-12Z"/><path d="M110 20c-4-10 6-18 14-14c8 3 12-1 18-1c10 0 14 13 6 20c-6 4-13 1-19 4c-9 4-15-2-19-9Z"/></g>
-</g>
-</svg>
+<picture><source type="image/webp" srcset="assets/fotos/nueces-almendras.webp"><img class="pic" src="assets/fotos/nueces-almendras.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Nueces mariposa en su caja y almendras enteras en su bolsa" style="transform:rotate(1.5deg)"></picture>
 <h3>Frutos secos de lote fresco</h3>
 <p>Probamos cada lote antes de despacharlo. Van en su envase original, con su etiqueta.</p>
 <div class="nuts">
