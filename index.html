@@ -170,6 +170,34 @@ nav a.l:hover{text-decoration:underline}
 </section>
 
 <style>
+.fotos{display:flex;flex-direction:column;gap:12px;padding-block:0 clamp(72px,10vw,104px)}
+.fotos .sub{font-size:19px;color:var(--ink-s);max-width:620px}
+.galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,44px);list-style:none;margin:0;padding:34px 0 0}
+.foto{position:relative;margin:0;background:#fff;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:12px 12px 14px;transform:rotate(var(--r,-2deg))}
+.foto::before{content:"";position:absolute;left:50%;top:-17px;width:104px;height:32px;margin-left:-52px;background:var(--lima);border:2px solid var(--ink);opacity:.92;transform:rotate(var(--t,4deg))}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--lima-s)}
+.foto figcaption{margin-top:12px;text-align:center;font:clamp(19px,1.9vw,22px)/1.1 Shrikhand,serif;white-space:nowrap}
+.galeria li:nth-child(2) .foto{--r:1.5deg;--t:-3deg;margin-top:22px}
+.galeria li:nth-child(2) .foto::before{background:var(--mostaza)}
+.galeria li:nth-child(3) .foto{--r:-1deg;--t:2deg}
+@media(max-width:860px){
+.galeria{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*clamp(16px,4vw,24px));padding:34px clamp(16px,4vw,24px) 22px;scrollbar-width:none}
+.galeria::-webkit-scrollbar{display:none}
+.galeria li{flex:0 0 min(76%,300px);scroll-snap-align:center}
+.galeria li:nth-child(2) .foto{margin-top:0}
+}
+</style>
+<section id="fotos" class="wrap fotos" aria-labelledby="fotos-t">
+<h2 id="fotos-t">Así llega tu palta</h2>
+<p class="sub">Fotos nuestras, no de catálogo: palta Hass entera, con su cáscara, como la recibes en tu cocina.</p>
+<ul class="galeria">
+<li><figure class="foto"><picture><source type="image/webp" srcset="assets/fotos/palta-en-mano.webp"><img src="assets/fotos/palta-en-mano.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Una mano sostiene tres paltas Hass sobre una caja abierta"></picture><figcaption>Elegidas a mano</figcaption></figure></li>
+<li><figure class="foto"><picture><source type="image/webp" srcset="assets/fotos/palta-caja-ordenada.webp"><img src="assets/fotos/palta-caja-ordenada.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Caja de cartón con paltas Hass ordenadas en filas"></picture><figcaption>Ordenadas en su caja</figcaption></figure></li>
+<li><figure class="foto"><picture><source type="image/webp" srcset="assets/fotos/palta-caja-llena.webp"><img src="assets/fotos/palta-caja-llena.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Caja llena de paltas Hass vista desde arriba"></picture><figcaption>Recién retiradas</figcaption></figure></li>
+</ul>
+</section>
+
+<style>
 .rutas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 64px}
 .ruta{display:flex;align-items:center;gap:22px}
 .ruta img{width:clamp(120px,18vw,170px);flex:none}
